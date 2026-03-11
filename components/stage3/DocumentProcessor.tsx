@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
 import { useEffect, useRef } from "react";
@@ -42,13 +43,13 @@ export default function DocumentProcessor({ docs, isComplete }: DocumentProcesso
       </div>
 
       {/* Preview Panel */}
-      <div 
+      <div
         ref={containerRef}
         className="flex-1 border border-border rounded-[4px] bg-bg-input relative overflow-hidden p-6 font-mono text-[11px] leading-relaxed text-text-primary/40 select-none"
       >
         <div className="space-y-4">
-          <p>This Anti-Bribery and Corruption Policy (the "Policy") establishes the standards and procedures for ensuring compliance with all applicable anti-bribery and corruption laws, including but not limited to the Foreign Corrupt Practices Act (FCPA) and the UK Bribery Act. All employees, directors, and officers are required to adhere to these standards without exception.</p>
-          <p>Section 8.4: Due Diligence. The Company shall conduct reasonable due diligence on all third parties, including vendors, agents, and consultants, before entering into any business relationship. This process must include a review of the third party's reputation, ownership, and experience.</p>
+          <p>This Anti-Bribery and Corruption Policy (the &quot;Policy&quot;) establishes the standards and procedures for ensuring compliance with all applicable anti-bribery and corruption laws, including but not limited to the Foreign Corrupt Practices Act (FCPA) and the UK Bribery Act. All employees, directors, and officers are required to adhere to these standards without exception.</p>
+          <p>Section 8.4: Due Diligence. The Company shall conduct reasonable due diligence on all third parties, including vendors, agents, and consultants, before entering into any business relationship. This process must include a review of the third party&apos;s reputation, ownership, and experience.</p>
           <p>Section 8.5: Payment Controls. All payments must be supported by appropriate documentation. Payments exceeding ₹5,00,000 (Five Lakh Rupees) require dual signatory approval by both the Department Head and the Finance Director. Split payments to circumvent this limit are strictly prohibited.</p>
           <p>Section 8.7: Gifts and Hospitality. No employee may offer, give, or receive any gift or hospitality that could be perceived as influence. All gifts exceeding ₹1,000 must be recorded in the Central Gift Register within 48 hours.</p>
         </div>
@@ -60,8 +61,8 @@ export default function DocumentProcessor({ docs, isComplete }: DocumentProcesso
 
         {/* Scan Line */}
         {!isComplete && (
-          <div 
-            ref={scanLineRef} 
+          <div
+            ref={scanLineRef}
             className="absolute left-0 right-0 h-0.5 bg-cyan shadow-[0_0_8px_rgba(0,200,255,1)] z-10 pointer-events-none"
             style={{ top: "0%" }}
           />

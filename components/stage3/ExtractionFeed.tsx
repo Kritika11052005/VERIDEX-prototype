@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
 import { useEffect, useState, useRef } from "react";
@@ -54,7 +55,7 @@ export default function ExtractionFeed({ onComplete }: ExtractionFeedProps) {
   return (
     <div className="flex-1 border border-border bg-bg-base/50 rounded-[4px] flex flex-col min-h-0">
       {/* Terminal View */}
-      <div 
+      <div
         ref={scrollRef}
         className="flex-1 overflow-y-auto p-4 space-y-1.5 scrollbar-thin scrollbar-thumb-border-active"
       >
@@ -68,7 +69,7 @@ export default function ExtractionFeed({ onComplete }: ExtractionFeedProps) {
         <div className="flex items-center gap-4 flex-1 max-w-[400px]">
           <span className="text-[9px] mono text-text-secondary w-12">{Math.round(progress)}%</span>
           <div className="flex-1 h-1 bg-bg-base rounded-full overflow-hidden border border-border/30">
-            <div 
+            <div
               className="h-full bg-cyan transition-all duration-300 ease-out"
               style={{ width: `${progress}%` }}
             />

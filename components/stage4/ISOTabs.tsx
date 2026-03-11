@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
 import { MOCK_DATA } from "@/lib/mockData";
@@ -18,7 +19,7 @@ export default function ISOTabs({ activeTab, onTabChange }: ISOTabsProps) {
       {ISO_LIST.map((iso) => {
         const isActive = activeTab === iso;
         const score = (MOCK_DATA.isoScores as any)[iso]?.overall;
-        
+
         return (
           <button
             key={iso}

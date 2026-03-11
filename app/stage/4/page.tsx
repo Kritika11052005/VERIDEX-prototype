@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
 import { useState, useEffect } from "react";
@@ -31,7 +32,7 @@ export default function Stage4Page() {
               {activeTab} · {isoData.label}
             </div>
             <div className="h-1 bg-bg-panel rounded-full overflow-hidden border border-border mt-2">
-              <div 
+              <div
                 className="h-full bg-cyan transition-all duration-1000 ease-out"
                 style={{ width: `${isoData.overall}%` }}
               />

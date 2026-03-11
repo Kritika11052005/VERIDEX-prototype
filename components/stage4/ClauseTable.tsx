@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
 interface ClauseTableProps {
@@ -25,13 +26,13 @@ export default function ClauseTable({ clauses }: ClauseTableProps) {
         <span>SCORE</span>
         <span>CITATION</span>
       </div>
-      
+
       <div className="divide-y divide-border overflow-y-auto">
         {clauses.map((clause, i) => (
           <div key={i} className="grid grid-cols-[80px_1fr_120px_100px_100px] px-6 py-4 items-center gap-4 hover:bg-white/5 transition-colors">
             <span className="text-[11px] mono text-cyan">{clause.clause}</span>
             <span className="text-[12px] mono text-text-primary truncate">{clause.name}</span>
-            
+
             <div className="flex items-center gap-2">
               <span className={`text-[8px] font-bold px-1.5 py-0.5 rounded-[1px] border mono
                 ${clause.status === 'COMPLIANT' ? 'border-risk-low text-risk-low' : clause.status === 'PARTIAL' ? 'border-gold text-gold' : 'border-risk-critical text-risk-critical'}
@@ -42,8 +43,8 @@ export default function ClauseTable({ clauses }: ClauseTableProps) {
 
             <div className="flex gap-1 text-xs">
               {Array.from({ length: 5 }).map((_, j) => (
-                <div 
-                  key={j} 
+                <div
+                  key={j}
                   className={`w-2.5 h-1.5 rounded-[1px] ${j < Math.ceil(clause.score / 20) ? (clause.score > 75 ? 'bg-risk-low' : clause.score > 40 ? 'bg-gold' : 'bg-risk-critical') : 'bg-bg-base border border-border/30'}`}
                 />
               ))}

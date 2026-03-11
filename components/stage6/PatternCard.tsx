@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
 import { RefreshCw, Waves, Link as LinkIcon } from "lucide-react";
@@ -28,7 +29,7 @@ export default function PatternCard({ pattern, isActive, onSelect }: PatternCard
   };
 
   return (
-    <div 
+    <div
       onClick={onSelect}
       className={`
         bg-bg-panel border-l-4 rounded-[6px] p-5 cursor-pointer transition-all duration-300
@@ -50,7 +51,7 @@ export default function PatternCard({ pattern, isActive, onSelect }: PatternCard
         <p className="text-[11px] mono text-cyan tracking-tight">
           {pattern.accounts.join(" → ")}
         </p>
-        
+
         <div className="grid grid-cols-2 gap-4">
           <div className="flex flex-col">
             <span className="text-[8px] text-text-secondary mono uppercase tracking-widest">AMOUNT CYCLED</span>
